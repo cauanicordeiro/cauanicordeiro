@@ -31,7 +31,7 @@
     <!-- postgres -->
     <rect x="720" y="118" width="190" height="66" rx="12" fill="#141A10" stroke="#A8C686" stroke-width="1.5"/>
     <text x="815" y="146" font-size="18" fill="#F6F1E3">PostgreSQL</text>
-    <text x="815" y="168" font-size="12" fill="#A8C686">multi-tenant · EXPLAIN-tuned</text>
+    <text x="815" y="168" font-size="12" fill="#A8C686">EXPLAIN-tuned</text>
     <!-- realtime -->
     <rect x="1000" y="118" width="160" height="66" rx="12" fill="#FFC93C">
       <animate attributeName="fill-opacity" values="1;0.7;1" dur="2.6s" repeatCount="indefinite"/>
