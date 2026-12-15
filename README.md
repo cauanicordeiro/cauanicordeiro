@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png?v=2" alt="Cauani Cordeiro — Full-Stack Engineering" width="100%" />
+<img src="banner.png" alt="Cauani Cordeiro — Full-Stack Engineering" width="100%" />
 
 <img src="./bruxinha.svg" alt="Bruxinha voando" width="100%" />
 
@@ -64,6 +64,44 @@ I teach programming to **57K+ people** across Instagram and TikTok — systems t
 [LinkedIn](https://www.linkedin.com/in/cauanicordeiro/) · [Instagram](https://www.instagram.com/caucode_) · [TikTok](https://www.tiktok.com/@cau.ani)
 
 
+
+## Interface, UX & accessibility
+
+Backend rigor means little if the interface fights the user. Every system above ships with an interface designed, not decorated:
+
+- **Design system first** — one token set (color, type scale, 8px spacing grid, radii) reused across projects, with dark and light themes.
+- **WCAG-audited palette** — measured contrast ratios, not vibes: primary text 13.8:1 (AAA), accent on dark 10.2:1 (AAA), muted text 6.8:1 (AA). In light mode, yellow is never text on cream — it fails, so it is used only as a fill with dark text.
+- **Usability defaults** — 44px touch targets, visible 2px focus rings, 16px base type, full interactive states (hover, focus, disabled, loading, empty, error), and `prefers-reduced-motion` respected.
+- **Honest feedback** — server-recalculated totals, permission-aware screens (actions you cannot take are not rendered), and error states that explain what happened and what to do next.
+- **This profile itself** — descriptive alt text on every image, semantic heading hierarchy, dark/light-aware graphics, and links that say where they go.
+
+## Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=cauanicordeiro&theme=react-dark&bg_color=141A10&color=A8C686&line=FFC93C&point=F6F1E3&area=true&hide_border=true" alt="Contribution activity graph for the last 31 days" width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cauanicordeiro&layout=donut&theme=dark&hide_border=true&bg_color=141A10&title_color=A8C686&text_color=F6F1E3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cauanicordeiro&layout=donut&hide_border=true&bg_color=F6F1E3&title_color=4A5D3A&text_color=232B1E" />
+  <img alt="Most used languages donut chart" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cauanicordeiro&layout=donut&theme=dark&hide_border=true&bg_color=141A10&title_color=A8C686&text_color=F6F1E3" />
+</picture>
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,postgres,mysql,java,spring,docker,git,github,vscode&perline=12" alt="Tech stack icons: TypeScript, JavaScript, React, Node.js, PostgreSQL, MySQL, Java, Spring, Docker, Git, GitHub, VS Code" />
+
+<img src="https://komarev.com/ghpvc/?username=cauanicordeiro&color=FFC93C&style=flat-square&label=Profile+views" alt="Profile views counter" />
+
+<details>
+<summary>Psst — there is something hidden here. Open it.</summary>
+
+<br/>
+
+You found the easter egg. 🧹
+
+The little witch flying under the banner is not decoration — she is the reminder that serious engineering and delight are not opposites. Race conditions eliminated, authorization on the server, tests that can actually fail... and a witch crossing the sky while it all holds.
+
+If you are a recruiter reading this: the rigor is real, and so is the care for the person on the other side of the screen. That combination is the whole point.
+
+</details>
+
 ## Contribution graph
 
 <picture>
@@ -74,6 +112,4 @@ I teach programming to **57K+ people** across Instagram and TikTok — systems t
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=cauanicordeiro&theme=dark&hide_border=true&background=141A10&ring=FFC93C&fire=FFC93C&currStreakLabel=A8C686" alt="GitHub streak" />
 
-<img src="https://trophy.ryglcloud.net/?username=cauanicordeiro&theme=darkhub&no-frame=true&no-bg=true&column=7" alt="GitHub trophies" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=cauanicordeiro&show_icons=true&theme=dark&hide_border=true&bg_color=141A10&title_color=A8C686&icon_color=FFC93C&text_color=F6F1E3" alt="GitHub stats" />

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png?v=2" alt="Cauani Cordeiro — Engenharia Full-Stack" width="100%" />
+<img src="banner.png" alt="Cauani Cordeiro — Engenharia Full-Stack" width="100%" />
 
 <img src="./bruxinha.svg" alt="Bruxinha voando" width="100%" />
 
@@ -64,6 +64,44 @@ Ensino programação para **57 mil+ pessoas** no Instagram e no TikTok — pensa
 [LinkedIn](https://www.linkedin.com/in/cauanicordeiro/) · [Instagram](https://www.instagram.com/caucode_) · [TikTok](https://www.tiktok.com/@cau.ani)
 
 
+
+## Interface, UX & acessibilidade
+
+Rigor de backend vale pouco se a interface briga com o usuário. Cada sistema acima entrega uma interface projetada, não decorada:
+
+- **Design system primeiro** — um conjunto de tokens (cor, escala tipográfica, grade de espaçamento de 8px, raios) reutilizado entre projetos, com temas claro e escuro.
+- **Paleta auditada por WCAG** — razões de contraste medidas, não achismo: texto principal 13,8:1 (AAA), destaque no escuro 10,2:1 (AAA), texto secundário 6,8:1 (AA). No modo claro, amarelo nunca é texto sobre creme — reprova, então só entra como preenchimento com texto escuro.
+- **Padrões de usabilidade** — alvos de toque de 44px, foco visível de 2px, texto base de 16px, estados completos (hover, foco, desabilitado, carregando, vazio, erro) e `prefers-reduced-motion` respeitado.
+- **Feedback honesto** — totais recalculados no servidor, telas cientes de permissão (ação que você não pode fazer não é renderizada) e erros que explicam o que aconteceu e o próximo passo.
+- **Este próprio perfil** — texto alternativo descritivo em toda imagem, hierarquia semântica de títulos, gráficos cientes de tema claro/escuro e links que dizem para onde vão.
+
+## Atividade
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=cauanicordeiro&theme=react-dark&bg_color=141A10&color=A8C686&line=FFC93C&point=F6F1E3&area=true&hide_border=true" alt="Gráfico de atividade de contribuições dos últimos 31 dias" width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cauanicordeiro&layout=donut&theme=dark&hide_border=true&bg_color=141A10&title_color=A8C686&text_color=F6F1E3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cauanicordeiro&layout=donut&hide_border=true&bg_color=F6F1E3&title_color=4A5D3A&text_color=232B1E" />
+  <img alt="Gráfico de rosca das linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cauanicordeiro&layout=donut&theme=dark&hide_border=true&bg_color=141A10&title_color=A8C686&text_color=F6F1E3" />
+</picture>
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,postgres,mysql,java,spring,docker,git,github,vscode&perline=12" alt="Ícones da stack: TypeScript, JavaScript, React, Node.js, PostgreSQL, MySQL, Java, Spring, Docker, Git, GitHub, VS Code" />
+
+<img src="https://komarev.com/ghpvc/?username=cauanicordeiro&color=FFC93C&style=flat-square&label=Profile+views" alt="Contador de visualizações do perfil" />
+
+<details>
+<summary>Psst — tem algo escondido aqui. Abre.</summary>
+
+<br/>
+
+Você achou o easter egg. 🧹
+
+A bruxinha voando embaixo do banner não é decoração — é o lembrete de que engenharia séria e encanto não são opostos. Race conditions eliminadas, autorização no servidor, testes que conseguem falhar... e uma bruxa cruzando o céu enquanto tudo se sustenta.
+
+Se você é recrutador lendo isto: o rigor é real, e o cuidado com a pessoa do outro lado da tela também. Essa combinação é o ponto inteiro.
+
+</details>
+
 ## Gráfico de contribuições
 
 <picture>
@@ -74,6 +112,4 @@ Ensino programação para **57 mil+ pessoas** no Instagram e no TikTok — pensa
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=cauanicordeiro&theme=dark&hide_border=true&background=141A10&ring=FFC93C&fire=FFC93C&currStreakLabel=A8C686" alt="GitHub streak" />
 
-<img src="https://trophy.ryglcloud.net/?username=cauanicordeiro&theme=darkhub&no-frame=true&no-bg=true&column=7" alt="GitHub trophies" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=cauanicordeiro&show_icons=true&theme=dark&hide_border=true&bg_color=141A10&title_color=A8C686&icon_color=FFC93C&text_color=F6F1E3" alt="GitHub stats" />
