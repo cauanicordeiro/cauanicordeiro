@@ -1,22 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img" aria-label="Bruxinha voando"><title>Bruxinha voando</title><desc>Uma bruxinha em sua vassoura atravessa a tela deixando um rastro de brilho dourado.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img" aria-label="Bruxinha voando">
+  <title>Bruxinha voando</title>
+  <desc>Uma bruxinha em sua vassoura atravessa a tela deixando um rastro de aurora verde e dourada.</desc>
   <defs>
     <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFC93C" stop-opacity="0"/>
-      <stop offset="1" stop-color="#FFC93C" stop-opacity="0.85"/>
+      <stop offset="0" stop-color="#A8C686" stop-opacity="0"/>
+      <stop offset="0.6" stop-color="#A8C686" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFC93C" stop-opacity="0.9"/>
     </linearGradient>
+    <filter id="bsoft" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
   </defs>
-  <g opacity="0.55">
-    <circle cx="90" cy="26" r="1.6" fill="#A8C686"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/></circle>
-    <circle cx="300" cy="88" r="1.4" fill="#FFC93C"><animate attributeName="opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="560" cy="22" r="1.6" fill="#A8C686"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/></circle>
-    <circle cx="760" cy="80" r="1.4" fill="#FFC93C"><animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/></circle>
-    <path d="M180 60 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 z" fill="#FFC93C"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/></path>
-    <path d="M660 44 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 z" fill="#A8C686"><animate attributeName="opacity" values="1;0.2;1" dur="3.2s" repeatCount="indefinite"/></path>
+  <!-- aurora dust -->
+  <g>
+    <circle cx="110" cy="30" r="2.2" fill="#A8C686"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="320" cy="86" r="1.8" fill="#FFC93C"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="580" cy="26" r="2" fill="#A8C686"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="780" cy="82" r="1.7" fill="#FFC93C"><animate attributeName="opacity" values="1;0.25;1" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="450" cy="98" r="1.4" fill="#F6F1E3"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="680" cy="60" r="1.3" fill="#F6F1E3"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="3.6s" repeatCount="indefinite"/></circle>
   </g>
   <g>
-    <animateTransform attributeName="transform" type="translate" values="-140 58; 1040 34" dur="9s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="-150 58; 1050 34" dur="9s" repeatCount="indefinite"/>
     <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" dur="1.6s" repeatCount="indefinite" additive="sum"/>
-    <rect x="-120" y="4" width="120" height="3" rx="1.5" fill="url(#trail)"/>
+    <!-- aurora ribbon trail -->
+    <path fill="none" stroke="url(#trail)" stroke-width="7" stroke-linecap="round" filter="url(#bsoft)" opacity="0.9">
+      <animate attributeName="d" dur="1.6s" repeatCount="indefinite"
+        values="M-150 8 C-110 2 -70 14 -34 7 C-20 4 -8 5 2 6;
+                M-150 4 C-110 12 -70 2 -34 10 C-20 13 -8 9 2 6;
+                M-150 8 C-110 2 -70 14 -34 7 C-20 4 -8 5 2 6"/>
+    </path>
     <g fill="#141A10" stroke="#A8C686" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
       <path d="M-6 8 L34 -4 L40 2 L4 12 Z" fill="#2A3521"/>
       <path d="M34 -4 L52 -8 L50 6 L40 2 Z" fill="#FFC93C" stroke="#FFC93C"/>
@@ -27,8 +40,8 @@
       <path d="M2 -14 Q14 -10 22 -6" fill="none"/>
       <path d="M-10 -30 Q-20 -20 -18 -8" fill="none"/>
     </g>
-    <circle cx="-30" cy="2" r="2" fill="#FFC93C"><animate attributeName="opacity" values="1;0.1;1" dur="0.9s" repeatCount="indefinite"/></circle>
-    <circle cx="-48" cy="8" r="1.5" fill="#A8C686"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.1s" repeatCount="indefinite"/></circle>
-    <circle cx="-66" cy="0" r="1.2" fill="#FFC93C"><animate attributeName="opacity" values="1;0.2;1" dur="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="-38" cy="4" r="2.2" fill="#FFC93C"><animate attributeName="opacity" values="1;0.1;1" dur="0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="-60" cy="10" r="1.7" fill="#A8C686"><animate attributeName="opacity" values="0.1;1;0.1" dur="1.15s" repeatCount="indefinite"/></circle>
+    <circle cx="-84" cy="2" r="1.4" fill="#FFC93C"><animate attributeName="opacity" values="1;0.2;1" dur="0.85s" repeatCount="indefinite"/></circle>
   </g>
 </svg>

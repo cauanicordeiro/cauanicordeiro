@@ -5,7 +5,7 @@
 <img src="./bruxinha.svg" alt="Bruxinha voando" width="100%" />
 
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=A8C686&center=true&vCenter=true&width=720&lines=Sistemas+em+tempo+real+corretos+sob+carga;Race+conditions+eliminadas%2C+n%C3%A3o+escondidas;Autoriza%C3%A7%C3%A3o+no+servidor.+Sempre.;Testes+que+conseguem+falhar" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=24&duration=2600&pause=900&color=A8C686&center=true&vCenter=true&width=720&lines=Sistemas+em+tempo+real+corretos+sob+carga;Race+conditions+eliminadas%2C+n%C3%A3o+escondidas;Autoriza%C3%A7%C3%A3o+no+servidor.+Sempre.;Testes+que+conseguem+falhar" alt="Typing SVG" />
 
 [English](README.md) · **Português (Brasil)**
 
