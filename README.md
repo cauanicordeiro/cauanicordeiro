@@ -2,6 +2,9 @@
 
 <img src="banner.png" alt="Cauani Cordeiro — Full-Stack Engineering" width="100%" />
 
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=A8C686&center=true&vCenter=true&width=720&lines=Real-time+systems+that+stay+correct+under+load;Race+conditions+eliminated%2C+not+hidden;Authorization+on+the+server.+Always.;Tests+that+can+actually+fail" alt="Typing SVG" />
+
 **English** · [Português (Brasil)](README.pt-BR.md)
 
 </div>
@@ -56,5 +59,18 @@ Shift management across the full stack: schedule modeling in PostgreSQL, automat
 I teach programming to **57K+ people** across Instagram and TikTok — systems thinking, backend engineering, and the unglamorous parts of shipping software.
 
 [LinkedIn](https://www.linkedin.com/in/cauanicordeiro/) · [Instagram](https://www.instagram.com/caucode_) · [TikTok](https://www.tiktok.com/@cau.ani)
+
+
+## Contribution graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cauanicordeiro/cauanicordeiro/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cauanicordeiro/cauanicordeiro/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/cauanicordeiro/cauanicordeiro/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=cauanicordeiro&theme=dark&hide_border=true&background=141A10&ring=FFC93C&fire=FFC93C&currStreakLabel=A8C686" alt="GitHub streak" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=cauanicordeiro&theme=darkhub&no-frame=true&no-bg=true&column=7" alt="GitHub trophies" />
 
 <img src="https://github-readme-stats.vercel.app/api?username=cauanicordeiro&show_icons=true&theme=dark&hide_border=true&bg_color=141A10&title_color=A8C686&icon_color=FFC93C&text_color=F6F1E3" alt="GitHub stats" />

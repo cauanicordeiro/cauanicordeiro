@@ -2,6 +2,9 @@
 
 <img src="banner.png" alt="Cauani Cordeiro — Engenharia Full-Stack" width="100%" />
 
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=A8C686&center=true&vCenter=true&width=720&lines=Sistemas+em+tempo+real+corretos+sob+carga;Race+conditions+eliminadas%2C+n%C3%A3o+escondidas;Autoriza%C3%A7%C3%A3o+no+servidor.+Sempre.;Testes+que+conseguem+falhar" alt="Typing SVG" />
+
 [English](README.md) · **Português (Brasil)**
 
 </div>
@@ -56,5 +59,18 @@ Gestão de turnos na stack inteira: modelagem de horários em PostgreSQL, descon
 Ensino programação para **57 mil+ pessoas** no Instagram e no TikTok — pensamento sistêmico, engenharia de backend e as partes nada glamourosas de entregar software.
 
 [LinkedIn](https://www.linkedin.com/in/cauanicordeiro/) · [Instagram](https://www.instagram.com/caucode_) · [TikTok](https://www.tiktok.com/@cau.ani)
+
+
+## Gráfico de contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cauanicordeiro/cauanicordeiro/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cauanicordeiro/cauanicordeiro/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/cauanicordeiro/cauanicordeiro/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=cauanicordeiro&theme=dark&hide_border=true&background=141A10&ring=FFC93C&fire=FFC93C&currStreakLabel=A8C686" alt="GitHub streak" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=cauanicordeiro&theme=darkhub&no-frame=true&no-bg=true&column=7" alt="GitHub trophies" />
 
 <img src="https://github-readme-stats.vercel.app/api?username=cauanicordeiro&show_icons=true&theme=dark&hide_border=true&bg_color=141A10&title_color=A8C686&icon_color=FFC93C&text_color=F6F1E3" alt="GitHub stats" />
