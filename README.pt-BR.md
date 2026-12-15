@@ -11,6 +11,8 @@
 
 ## Engenheira full-stack construindo sistemas em tempo real
 
+> Conhecida na comunidade como **A Bruxa do Backend**. Eu não debugo. Eu exorcizo.
+
 Projeto e entrego sistemas em produção onde correção sob concorrência não é opcional: pipelines de mensageria multi-provider, presença em tempo real e autorização aplicada no servidor. Hoje construo uma plataforma de atendimento multi-tenant usada por **mais de 1.500 usuários em 100+ empresas, processando ~10M de mensagens/mês**.
 
 `TypeScript` · `Node.js` · `React` · `PostgreSQL` · `Socket.io` · `RabbitMQ` · `Docker`
