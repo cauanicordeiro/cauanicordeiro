@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="Cauani Cordeiro — Engenharia Full-Stack" width="100%" />
+<img src="banner.svg" alt="Cauani Cordeiro — Engenharia Full-Stack" width="100%" />
 
 <img src="./bruxinha.svg" alt="Bruxinha voando" width="100%" />
 

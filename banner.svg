@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Cauani Cordeiro — Full-Stack Engineering, Real-Time Systems, Applied AI">
+  <title>Cauani Cordeiro — Full-Stack Engineering</title>
+  <desc>Banner animado com aurora verde e dourada fluindo sobre fundo escuro.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E130B"/>
+      <stop offset="0.55" stop-color="#141A10"/>
+      <stop offset="1" stop-color="#1E2619"/>
+    </linearGradient>
+    <linearGradient id="auroraGreen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A8C686" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#A8C686" stop-opacity="0.75"/>
+      <stop offset="0.7" stop-color="#7FB069" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#A8C686" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="auroraGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFC93C" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFC93C" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#FFC93C" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="soft2" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#bg)"/>
+
+  <!-- Aurora ribbons: paths morph continuously -->
+  <g filter="url(#soft)">
+    <path fill="url(#auroraGreen)" opacity="0.85">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite"
+        values="M-60,150 C200,60 420,220 660,120 C880,30 1060,160 1260,90 L1260,190 C1040,250 860,140 640,220 C420,300 200,180 -60,240 Z;
+                M-60,110 C220,190 430,70 670,170 C890,260 1050,80 1260,150 L1260,250 C1050,190 870,290 650,200 C430,110 210,260 -60,190 Z;
+                M-60,150 C200,60 420,220 660,120 C880,30 1060,160 1260,90 L1260,190 C1040,250 860,140 640,220 C420,300 200,180 -60,240 Z"/>
+    </path>
+    <path fill="url(#auroraGold)" opacity="0.7">
+      <animate attributeName="d" dur="14s" repeatCount="indefinite"
+        values="M-60,220 C240,150 460,260 700,180 C920,110 1080,220 1260,170 L1260,250 C1060,290 900,210 690,270 C470,330 230,240 -60,290 Z;
+                M-60,180 C230,250 470,150 710,230 C930,300 1070,170 1260,220 L1260,300 C1050,260 910,320 700,250 C480,180 240,300 -60,240 Z;
+                M-60,220 C240,150 460,260 700,180 C920,110 1080,220 1260,170 L1260,250 C1060,290 900,210 690,270 C470,330 230,240 -60,290 Z"/>
+    </path>
+  </g>
+  <g filter="url(#soft2)">
+    <path fill="none" stroke="#A8C686" stroke-width="3" opacity="0.8">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite"
+        values="M-60,150 C200,60 420,220 660,120 C880,30 1060,160 1260,90;
+                M-60,110 C220,190 430,70 670,170 C890,260 1050,80 1260,150;
+                M-60,150 C200,60 420,220 660,120 C880,30 1060,160 1260,90"/>
+    </path>
+    <path fill="none" stroke="#FFC93C" stroke-width="2.4" opacity="0.75">
+      <animate attributeName="d" dur="14s" repeatCount="indefinite"
+        values="M-60,220 C240,150 460,260 700,180 C920,110 1080,220 1260,170;
+                M-60,180 C230,250 470,150 710,230 C930,300 1070,170 1260,220;
+                M-60,220 C240,150 460,260 700,180 C920,110 1080,220 1260,170"/>
+    </path>
+  </g>
+
+  <!-- Twinkling stars -->
+  <g fill="#F6F1E3">
+    <circle cx="120" cy="52" r="1.8"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="340" cy="38" r="1.4"><animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="560" cy="64" r="1.7"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="790" cy="42" r="1.3"><animate attributeName="opacity" values="1;0.25;1" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="1010" cy="58" r="1.8"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1130" cy="96" r="1.3"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="220" cy="96" r="1.2"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="900" cy="110" r="1.2"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="3.6s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- Name block -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="150" font-size="62" font-weight="800" fill="#F6F1E3" letter-spacing="1">CAUANI CORDEIRO</text>
+    <rect x="66" y="168" width="120" height="4" rx="2" fill="#FFC93C">
+      <animate attributeName="width" values="120;190;120" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="64" y="206" font-family="'Fira Code', Consolas, monospace" font-size="19" fill="#A8C686" letter-spacing="2">FULL-STACK ENGINEERING · REAL-TIME SYSTEMS · APPLIED AI</text>
+    <text x="64" y="240" font-family="'Fira Code', Consolas, monospace" font-size="16" fill="#F6F1E3" opacity="0.85" letter-spacing="1.5">TYPESCRIPT · NODE.JS · REACT · POSTGRESQL</text>
+  </g>
+
+  <!-- Minimal architecture nodes, right side -->
+  <g font-family="'Fira Code', Consolas, monospace" font-size="13" text-anchor="middle">
+    <g>
+      <rect x="800" y="120" width="86" height="40" rx="10" fill="#141A10" fill-opacity="0.75" stroke="#A8C686" stroke-width="1.4"/>
+      <text x="843" y="145" fill="#F6F1E3">DEVICE</text>
+      <rect x="916" y="120" width="66" height="40" rx="10" fill="#141A10" fill-opacity="0.75" stroke="#A8C686" stroke-width="1.4"/>
+      <text x="949" y="145" fill="#F6F1E3">API</text>
+      <rect x="1012" y="120" width="96" height="40" rx="10" fill="#141A10" fill-opacity="0.75" stroke="#A8C686" stroke-width="1.4"/>
+      <text x="1060" y="145" fill="#F6F1E3">SERVICES</text>
+      <path d="M886 140 H916 M982 140 H1012" stroke="#A8C686" stroke-width="1.6"/>
+      <circle r="3.4" fill="#FFC93C">
+        <animateMotion dur="3.2s" repeatCount="indefinite" path="M843 140 H1060"/>
+      </circle>
+    </g>
+    <g>
+      <rect x="916" y="196" width="66" height="40" rx="10" fill="#141A10" fill-opacity="0.75" stroke="#A8C686" stroke-width="1.4"/>
+      <text x="949" y="221" fill="#F6F1E3">DATA</text>
+      <rect x="1012" y="196" width="96" height="40" rx="10" fill="#FFC93C" fill-opacity="0.92">
+        <animate attributeName="fill-opacity" values="0.92;0.65;0.92" dur="2.8s" repeatCount="indefinite"/>
+      </rect>
+      <text x="1060" y="221" fill="#141A10" font-weight="700">AI</text>
+      <path d="M949 160 V196 M982 216 H1012" stroke="#A8C686" stroke-width="1.6"/>
+    </g>
+  </g>
+</svg>
