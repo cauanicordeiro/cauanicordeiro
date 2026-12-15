@@ -2,8 +2,10 @@
 
 <img src="banner.png" alt="Cauani Cordeiro — Full-Stack Engineering" width="100%" />
 
+<img src="./bruxinha.svg" alt="Bruxinha voando" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=A8C686&center=true&vCenter=true&width=720&lines=A+Bruxa+do+Backend+%F0%9F%90%8D;Real-time+systems+that+stay+correct+under+load;Race+conditions+eliminated%2C+not+hidden;Authorization+on+the+server.+Always.;Tests+that+can+actually+fail" alt="Typing SVG" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=A8C686&center=true&vCenter=true&width=720&lines=Real-time+systems+that+stay+correct+under+load;Race+conditions+eliminated%2C+not+hidden;Authorization+on+the+server.+Always.;Tests+that+can+actually+fail" alt="Typing SVG" />
 
 **English** · [Português (Brasil)](README.pt-BR.md)
 
@@ -11,7 +13,6 @@
 
 ## Full-stack engineer building real-time systems
 
-> Known in the community as **A Bruxa do Backend** — the backend witch. I don't debug. I exorcise.
 
 I design and ship production systems where correctness under concurrency is not optional: multi-provider messaging pipelines, real-time presence, and authorization enforced on the server. Today I build a multi-tenant customer-service platform used by **1,500+ users across 100+ companies, processing ~10M messages/month**.
 
