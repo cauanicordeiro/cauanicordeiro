@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Diagrama animado: webhook e API convergem para upsert atômico no PostgreSQL, com autorização no servidor retornando 403, e eventos em tempo real via Socket.io">
+  <title>Arquitetura de mensageria em tempo real</title>
+  <desc>Webhook e API escrevem na mesma conversa; um upsert atômico elimina a race condition; autorização server-side bloqueia acessos indevidos com 403; eventos fluem em tempo real via Socket.io.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E130B"/>
+      <stop offset="1" stop-color="#1E2619"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A8C686"/>
+      <stop offset="1" stop-color="#FFC93C"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg2)"/>
+  <g font-family="'Fira Code', Consolas, monospace" text-anchor="middle">
+    <!-- sources -->
+    <rect x="50" y="60" width="170" height="58" rx="12" fill="#141A10" stroke="#A8C686" stroke-width="1.5"/>
+    <text x="135" y="86" font-size="17" fill="#F6F1E3">Webhook</text>
+    <text x="135" y="106" font-size="12" fill="#A8C686">Meta · Z-API</text>
+    <rect x="50" y="180" width="170" height="58" rx="12" fill="#141A10" stroke="#A8C686" stroke-width="1.5"/>
+    <text x="135" y="206" font-size="17" fill="#F6F1E3">API</text>
+    <text x="135" y="226" font-size="12" fill="#A8C686">REST · agentes</text>
+    <!-- upsert -->
+    <rect x="380" y="118" width="220" height="66" rx="12" fill="#141A10" stroke="#FFC93C" stroke-width="2" filter="url(#glow)"/>
+    <text x="490" y="146" font-size="18" fill="#FFC93C" font-weight="700">Atomic upsert</text>
+    <text x="490" y="168" font-size="12" fill="#F6F1E3">race condition eliminated</text>
+    <!-- postgres -->
+    <rect x="720" y="118" width="190" height="66" rx="12" fill="#141A10" stroke="#A8C686" stroke-width="1.5"/>
+    <text x="815" y="146" font-size="18" fill="#F6F1E3">PostgreSQL</text>
+    <text x="815" y="168" font-size="12" fill="#A8C686">multi-tenant · EXPLAIN-tuned</text>
+    <!-- realtime -->
+    <rect x="1000" y="118" width="160" height="66" rx="12" fill="#FFC93C">
+      <animate attributeName="fill-opacity" values="1;0.7;1" dur="2.6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1080" y="146" font-size="18" fill="#141A10" font-weight="700">Socket.io</text>
+    <text x="1080" y="168" font-size="12" fill="#141A10">real-time events</text>
+    <!-- auth -->
+    <rect x="720" y="222" width="190" height="52" rx="12" fill="#141A10" stroke="#FFC93C" stroke-width="1.5"/>
+    <text x="815" y="245" font-size="15" fill="#F6F1E3">Server-side auth</text>
+    <text x="815" y="264" font-size="12" fill="#FFC93C">403 · 300+ tests</text>
+    <!-- flows -->
+    <path d="M220 89 C300 89 300 138 380 143" fill="none" stroke="url(#flow)" stroke-width="2.4"/>
+    <path d="M220 209 C300 209 300 160 380 157" fill="none" stroke="url(#flow)" stroke-width="2.4"/>
+    <path d="M600 151 H720" stroke="url(#flow)" stroke-width="2.4"/>
+    <path d="M910 151 H1000" stroke="url(#flow)" stroke-width="2.4"/>
+    <path d="M815 184 V222" stroke="#FFC93C" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <circle r="4.5" fill="#FFC93C" filter="url(#glow)">
+      <animateMotion dur="3.4s" repeatCount="indefinite" path="M220 89 C300 89 300 138 380 143 L600 151 L910 151 L1000 151"/>
+    </circle>
+    <circle r="4.5" fill="#A8C686" filter="url(#glow)">
+      <animateMotion dur="3.4s" begin="1.7s" repeatCount="indefinite" path="M220 209 C300 209 300 160 380 157 L600 151 L910 151 L1000 151"/>
+    </circle>
+  </g>
+</svg>

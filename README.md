@@ -20,13 +20,15 @@ I design and ship production systems where correctness under concurrency is not 
 
 ---
 
+<img src="./divisor-aurora.svg" alt="" width="100%" />
+
 ## Featured engineering
 
 ### 01 · Messaging pipeline — race condition eliminated `PRODUCTION`
 
 Two writers raced on the same conversation record: provider webhooks (Meta / Z-API) and the REST API. Under load, last-write-wins corrupted state. I replaced the read-modify-write path with an **atomic upsert**, making ingestion idempotent regardless of arrival order, and proved it with **mutation testing** — the suite fails if the guard is removed.
 
-![Messaging architecture](arquitetura-mensageria.png)
+![Messaging architecture](arquitetura.svg)
 
 **Decisions:** single-writer semantics at the database · idempotency keys on ingestion · authorization checked server-side before any state transition.
 

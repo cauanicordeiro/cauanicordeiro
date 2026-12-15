@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 26" width="1200" height="26" role="img" aria-label="Divisor decorativo em aurora">
+  <defs>
+    <linearGradient id="dgrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A8C686" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFC93C" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#A8C686" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dsoft" x="-5%" y="-120%" width="110%" height="340%">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
+  </defs>
+  <path fill="none" stroke="url(#dgrad)" stroke-width="3" filter="url(#dsoft)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,13 C200,4 400,22 600,13 C800,4 1000,22 1200,13;
+              M0,13 C200,22 400,4 600,13 C800,22 1000,4 1200,13;
+              M0,13 C200,4 400,22 600,13 C800,4 1000,22 1200,13"/>
+  </path>
+</svg>

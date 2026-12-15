@@ -20,13 +20,15 @@ Projeto e entrego sistemas em produção onde correção sob concorrência não 
 
 ---
 
+<img src="./divisor-aurora.svg" alt="" width="100%" />
+
 ## Engenharia em destaque
 
 ### 01 · Pipeline de mensageria — race condition eliminada `PRODUÇÃO`
 
 Dois escritores disputavam o mesmo registro de conversa: webhooks dos providers (Meta / Z-API) e a API REST. Sob carga, o "último a escrever vence" corrompia o estado. Substituí o caminho de ler-modificar-escrever por um **upsert atômico**, tornando a ingestão idempotente independente da ordem de chegada, e provei com **testes de mutação** — a suíte falha se a proteção for removida.
 
-![Arquitetura de mensageria](arquitetura-mensageria.png)
+![Arquitetura de mensageria](arquitetura.svg)
 
 **Decisões:** semântica de escritor único no banco · chaves de idempotência na ingestão · autorização verificada no servidor antes de qualquer transição de estado.
 
