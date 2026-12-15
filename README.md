@@ -77,7 +77,6 @@ Backend rigor means little if the interface fights the user. Every system above 
 
 ## Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=cauanicordeiro&theme=react-dark&bg_color=141A10&color=A8C686&line=FFC93C&point=F6F1E3&area=true&hide_border=true" alt="Contribution activity graph for the last 31 days" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=cauanicordeiro&layout=donut&theme=dark&hide_border=true&bg_color=141A10&title_color=A8C686&text_color=F6F1E3" />
