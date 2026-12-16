@@ -63,7 +63,7 @@ Gestão de turnos na stack inteira: modelagem de horários em PostgreSQL, descon
 
 Ensino programação para **57 mil+ pessoas** no Instagram e no TikTok — pensamento sistêmico, engenharia de backend e as partes nada glamourosas de entregar software.
 
-[LinkedIn](https://www.linkedin.com/in/cauanicordeiro/) · [Instagram](https://www.instagram.com/caucode_) · [TikTok](https://www.tiktok.com/@cau.ani)
+[LinkedIn](https://www.linkedin.com/in/cauanicordeiro/) · [Instagram](https://www.instagram.com/caucode_) · [TikTok](https://www.tiktok.com/@caucode_)
 
 
 

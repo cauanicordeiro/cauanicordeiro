@@ -63,7 +63,7 @@ Shift management across the full stack: schedule modeling in PostgreSQL, automat
 
 I teach programming to **57K+ people** across Instagram and TikTok — systems thinking, backend engineering, and the unglamorous parts of shipping software.
 
-[LinkedIn](https://www.linkedin.com/in/cauanicordeiro/) · [Instagram](https://www.instagram.com/caucode_) · [TikTok](https://www.tiktok.com/@cau.ani)
+[LinkedIn](https://www.linkedin.com/in/cauanicordeiro/) · [Instagram](https://www.instagram.com/caucode_) · [TikTok](https://www.tiktok.com/@caucode_)
 
 
 
